@@ -336,6 +336,7 @@ body{
 .emailbox{
     display: flex;
     gap: 20px;
+    margin-bottom: 10px;
 }
 .subemailbox{
     min-width: 100px;
